@@ -1,0 +1,590 @@
+html, body{
+    margin:0;
+    padding:0;
+
+    width:100%;
+    height:100%;
+
+    background:#2C3333;
+    color:#E7F6F2;
+    font-family:'Saira',sans-serif;
+
+}
+
+/* Header */
+
+header{
+    height:10vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.logo{
+    font-size:3.5rem;
+    font-weight:800;
+    letter-spacing:10px;
+}
+
+.logo-link{
+    text-decoration: none;
+    color: inherit;
+}
+
+.logo-link .logo{
+    cursor: pointer;
+}
+
+/* Home Page */
+
+.home-container{
+    height:90vh;
+    width:100%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    gap:4%;
+
+    padding:2%;
+    box-sizing:border-box;
+}
+
+.main-button{
+    flex:1;
+    max-width: 45%;
+    height:75%;
+
+    background:#395B64;
+
+    border-radius:2vw;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-decoration:none;
+    color:#E7F6F2;
+
+    font-size:3vw;
+    font-weight:700;
+    letter-spacing:0.3vw;
+
+    transition:all .4s ease;
+
+    box-shadow:0 0 2vw rgba(0,0,0,.2);
+}
+
+.main-button:hover{
+    background:#A5C9CA;
+    color:#2C3333;
+
+    transform:translateY(-1%) scale(1.03);
+
+    box-shadow:0 0 3vw rgba(165,201,202,.4);
+}
+
+/* About Page */
+
+.about-container{
+    height:90vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:2%;
+    box-sizing:border-box;
+}
+
+.about-card{
+    width:70%;
+    height:85%;
+
+    background:#395B64;
+
+    border-radius:2vw;
+
+    padding:3% 4%;
+    box-sizing:border-box;
+
+    box-shadow:0 0 2vw rgba(0,0,0,.25);
+
+    overflow:auto;
+}
+
+.about-card h2{
+    font-size:3vw;
+    margin-bottom:3%;
+    letter-spacing:.2vw;
+}
+
+.about-card p{
+    font-size:1.2vw;
+    line-height:1.6;
+    margin-bottom:2%;
+}
+
+.contact-info{
+    margin-top:4%;
+    padding-top:3%;
+    border-top:2px solid rgba(231,246,242,.2);
+}
+
+.contact-info h3{
+    font-size:2vw;
+    margin-bottom:2%;
+}
+
+.contact-info p{
+    margin-bottom:1.5%;
+}
+
+/* Projects Page */
+
+.projects-container{
+    height:90vh;
+    width:100%;
+
+    padding:2%;
+    box-sizing:border-box;
+
+    display:grid;
+
+    grid-template-columns:repeat(2, 1fr);
+
+    grid-template-rows:repeat(2, 1fr);
+
+    gap:2%;
+}
+
+.project-button{
+    background:#395B64;
+
+    border-radius:2vw;
+
+    height:100%;
+    width:100%;
+
+    min-height:0;  
+    min-width:0;    
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-decoration:none;
+    color:#E7F6F2;
+
+    text-align:center;
+
+    transition:all .35s ease;
+
+    box-shadow:0 0 2vw rgba(0,0,0,.2);
+}
+
+.project-button:hover{
+    background:#A5C9CA;
+    color:#2C3333;
+
+    transform:translateY(-1%) scale(1.03);
+
+    box-shadow:0 0 3vw rgba(165,201,202,.4);
+}
+
+.project-button img{
+    width:32%;
+    height:32%;
+
+    object-fit:contain;
+
+    margin-bottom:3%;
+}
+
+.project-button h2{
+    width:85%;
+
+    text-align:center;
+
+    font-size:1.3vw;
+    font-weight:700;
+
+    line-height:1.2;
+    letter-spacing:.05vw;
+}
+
+.friday-container{
+    height:90vh;
+    width:100%;
+
+    padding:2%;
+    box-sizing:border-box;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:space-between;
+}
+
+.friday-block{
+    flex:1;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    gap:5%;
+}
+
+/* reverse layout */
+.reverse{
+    flex-direction:row-reverse;
+}
+
+/* image section */
+.friday-image{
+    width:25%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.friday-image img{
+    width:45%;
+    height:auto;
+
+    object-fit:contain;
+}
+
+/* text section */
+.friday-text{
+    width:70%;
+}
+
+.friday-text h2{
+    font-size:1.8vw;
+    margin-bottom:2%;
+    letter-spacing:.2vw;
+}
+
+.friday-text p{
+    font-size:1vw;
+    line-height:1.5;
+    margin-bottom:1.5%;
+}
+
+.friday-image a{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.friday-image img{
+    cursor:pointer;
+    transition:0.3s ease;
+}
+
+.friday-image img:hover{
+    transform:scale(1.08);
+    filter:brightness(1.1);
+}
+
+/* Cursor Page */
+
+.cursor-block{
+    width:100%;
+    height:90vh;
+
+    padding:2% 4%;
+    box-sizing:border-box;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    gap:5%;
+}
+
+.cursor-image{
+    width:25%;
+    height:100%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.cursor-image a{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.cursor-image img{
+    width:55%;
+    height:auto;
+
+    object-fit:contain;
+
+    cursor:pointer;
+
+    transition:all .4s ease;
+}
+
+.cursor-image img:hover{
+    transform:scale(1.08);
+
+    filter:brightness(1.1);
+}
+
+.cursor-text{
+    width:70%;
+}
+
+.cursor-text h2{
+    font-size:2vw;
+
+    margin-bottom:2%;
+
+    letter-spacing:.15vw;
+}
+
+.cursor-text p{
+    font-size:1vw;
+
+    line-height:1.6;
+
+    margin-bottom:2%;
+}
+
+.cursor-features{
+    margin-top:3%;
+}
+
+.cursor-features h3{
+    font-size:1.3vw;
+
+    margin-bottom:1.5%;
+
+    letter-spacing:.1vw;
+}
+
+.cursor-features ul{
+    list-style:none;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:1% 4%;
+}
+
+.cursor-features li{
+    font-size:.9vw;
+
+    line-height:1.7;
+
+    color:#E7F6F2;
+}
+
+/* MP3 Page */
+
+.mp3-block{
+    width:96%;
+    height:82vh;
+
+    margin:auto;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    gap:3%;
+
+    box-sizing:border-box;
+}
+
+.mp3-image{
+    width:38%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.mp3-image img{
+    width:95%;
+    max-height:75vh;
+
+    object-fit:contain;
+
+    border-radius:20px;
+
+    transition:.4s;
+}
+
+.mp3-image img:hover{
+    transform:scale(1.03);
+}
+
+.mp3-text{
+    width:52%;
+    height:100%;
+
+    overflow-y:auto;
+
+    padding-right:1%;
+    box-sizing:border-box;
+}
+
+.mp3-text h2{
+    font-size:2.2vw;
+    margin-bottom:2%;
+}
+
+.mp3-text p{
+    font-size:1vw;
+    line-height:1.55;
+    margin-bottom:1.8%;
+}
+
+.mp3-features{
+    margin-top:2%;
+}
+
+.mp3-features h3{
+    font-size:1.4vw;
+    margin-bottom:1%;
+}
+
+.mp3-features ul{
+    list-style:none;
+    padding:0;
+}
+
+.mp3-features li{
+    font-size:.95vw;
+    line-height:1.5;
+    margin-bottom:.7%;
+}
+
+/* Lessy Page */
+
+.lessy-block{
+    width:100%;
+    height:90vh;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    gap:3%;
+
+    padding:2%;
+    box-sizing:border-box;
+
+    overflow:hidden;
+}
+
+/* LEFT: IMAGE GRID */
+.lessy-images{
+    width:40%;
+    height:100%;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    grid-template-rows:1fr 1fr;
+
+    gap:2%;
+
+    min-width:0;
+    min-height:0;
+}
+
+.lessy-images img{
+    width:100%;
+    height:100%;
+
+    object-fit:contain;
+
+    border-radius:1.2vw;
+
+    transition:0.3s ease;
+}
+
+.lessy-images img:hover{
+    transform:scale(1.05);
+}
+
+/* RIGHT: TEXT */
+.lessy-text{
+    width:55%;
+    min-width:55%;
+    max-width:55%;
+    height:100%;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:flex-start; 
+
+    box-sizing:border-box;
+
+    padding-right:1%;
+
+    overflow:hidden; 
+}
+
+.lessy-text h2,
+.lessy-text p,
+.lessy-features {
+    flex-shrink:0;
+}
+
+/* TITLE */
+.lessy-text h2{
+    font-size:2.2vw;
+    margin-bottom:2%;
+    letter-spacing:0.1vw;
+}
+
+/* PARAGRAPHS */
+.lessy-text p{
+    font-size:1.05vw;
+    line-height:1.5;
+    margin-bottom:1%;
+
+    min-height:1.6em; 
+}
+
+/* FEATURES */
+.lessy-features ul{
+    list-style:none;
+    padding:0;
+
+    display:flex;
+    flex-direction:column;
+    gap:0.5vh;
+}
+
+.lessy-features li{
+    font-size:0.95vw;
+    line-height:1.4;
+}
+
+.lessy-images a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+}
+
+.lessy-images a img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 1.2vw;
+    transition: 0.3s ease;
+}

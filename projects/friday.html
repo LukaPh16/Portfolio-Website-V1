@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>FRIDAY | ONE</title>
+
+        <link href="https://fonts.googleapis.com/css2?family=Saira:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="../css/style.css">
+    </head>
+
+    <body>
+
+    <header>
+        <a href="../index.html" class="logo-link">
+            <h1 class="logo">ONE</h1>
+        </a>
+    </header>
+
+    <main class="friday-container">
+
+        <!-- TOP SECTION -->
+        <section class="friday-block">
+
+            <div class="friday-image">
+                <a href="../images/jetson.png" target="_blank">
+                    <img src="../images/jetson.png" alt="Jetson System">
+                </a>
+            </div>
+
+            <div class="friday-text">
+                <h2>JETSON + AI CORE</h2>
+
+                <p>
+                    FRIDAY runs locally on a GPU-enabled system using Whisper for speech-to-text
+                    and Qwen2.5 (via Ollama) for natural language understanding.
+                </p>
+
+                <p>
+                    Audio is captured at 48kHz, converted to 16kHz, and processed in real-time
+                    using a voice activity detection system based on RMS decibels.
+                </p>
+
+                <p>
+                    The assistant operates in different modes: WAKE, LISTEN, THINK, TALK, and IDLE,
+                    which are synchronized with external hardware (Arduino control signals).
+                </p>
+            </div>
+
+        </section>
+
+        <!-- BOTTOM SECTION -->
+        <section class="friday-block reverse">
+
+            <div class="friday-image">
+                <a href="../images/mask.png" target="_blank">
+                    <img src="../images/mask.png" alt="Vision System">
+                </a>
+            </div>
+
+            <div class="friday-text">
+                <h2>VISION + CONTROL SYSTEM</h2>
+
+                <p>
+                    FRIDAY includes a real-time camera module using OpenCV and MediaPipe
+                    for face detection and tracking.
+                </p>
+
+                <p>
+                    The system continuously analyzes frames, counts detected faces,
+                    and can respond to voice commands like "how many people do you see".
+                </p>
+
+                <p>
+                    It also integrates external device control via serial communication
+                    and can send commands to a laptop over HTTP requests.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    </body>
+</html>
